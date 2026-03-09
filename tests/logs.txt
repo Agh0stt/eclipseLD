@@ -1,0 +1,94 @@
+EclipseLD - Copyright (c) - Abhigyan Ghosh 2026 - Present
+Project Eclipse
+Version: 
+v1.0.0 
+Date:
+Mon Mar  9 13:29:48 IST 2026
+eld test suite — 77 tests
+compiler:
+GCC (AArch64-Gnu-Linux)
+build:
+v1.0.0
+Release Build
+
+  PASS  01 basic link
+  PASS  02 ET_EXEC type
+  PASS  03 entry point VA
+  PASS  04 custom base VA
+  PASS  05 custom entry symbol
+  PASS  06 -e shorthand
+  PASS  07 multiple .o files
+  PASS  08 undefined symbol error
+  PASS  09 .data section
+  PASS  10 .bss section
+  PASS  11 ABS64 reloc
+  PASS  12 CALL26 reloc
+  PASS  13 archive pull
+  PASS  14 archive no-pull
+  PASS  15 -l flag
+  PASS  16 -L dir search
+  PASS  17 weak override
+  PASS  18 multiple definition
+  PASS  19 --defsym
+  PASS  20 --provide
+  PASS  21 --wrap
+  PASS  22 -u force undefined
+  PASS  23 SHN_COMMON
+  PASS  24 --gc-sections
+  PASS  25 --print-gc-sections
+  PASS  26 --no-gc-sections
+  PASS  27 --map file
+  PASS  28 --print-map
+  PASS  29 --build-id=fast
+  PASS  30 --build-id=sha1
+  PASS  31 --build-id=uuid
+  PASS  32 --build-id=md5
+  PASS  33 --build-id=none
+  PASS  34 --strip-all
+  PASS  35 --strip-debug
+  PASS  36 --emit-shdrs
+  PASS  37 --emit-symtab
+  PASS  38 --stats
+  PASS  39 -v verbose
+  PASS  40 --trace
+  PASS  41 --trace-symbol
+  PASS  42 -y trace shorthand
+  PASS  43 --warn-common
+  PASS  44 --warn-unresolved
+  PASS  45 --error-limit
+  PASS  46 --pie
+  PASS  47 --shared
+  PASS  48 --omagic
+  PASS  49 --soname
+  PASS  50 --rpath
+  PASS  51 --no-rosegment
+  PASS  52 --stack-size
+  PASS  53 PT_GNU_STACK default
+  PASS  54 script ENTRY()
+  PASS  55 script PROVIDE
+  PASS  56 script SEARCH_DIR
+  PASS  57 script ASSERT pass
+  PASS  58 script ASSERT fail
+  PASS  59 script OUTPUT_ARCH
+  PASS  60 script OUTPUT_FORMAT
+  PASS  61 script sym assignment
+  PASS  62 version script
+  PASS  63 --dynamic-list
+  PASS  64 --retain-symbols-file
+  PASS  65 --text-segment
+  PASS  66 --data-segment
+  PASS  67 --section-alignment
+  PASS  68 .init_array
+  PASS  69 .rodata data in output
+  PASS  70 autodetect .o
+  PASS  71 autodetect .a
+  PASS  72 output is executable
+  PASS  73 no output file
+  PASS  74 no input files
+  PASS  75 --why
+  PASS  76 multi archive
+  PASS  77 script EXTERN
+
+============================================================
+Results: 77 passed, 0 failed out of 77 run
+
